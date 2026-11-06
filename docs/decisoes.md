@@ -56,4 +56,5 @@ preferido a Haskell por ser imutável por construção e não possuir laços —
 força o uso de recursão e de operações sobre listas — com uma curva de entrada
 menor. Prolog não tem substituto razoável para o paradigma lógico.
 
-**Situação:** provisória. Pode ser revista nas etapas de implementação.
+**Situação:** revista na Etapa 06. O funcional foi implementado em Python, porque
+acreditei ser mais facil pra implementação por ser mais facil de entender.

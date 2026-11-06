@@ -108,4 +108,11 @@ domínio finito, aproximando a solução da programação por restrições.
 seguintes. Nesta etapa, o compromisso é apenas com o problema, não com a
 implementação.
 
-**Observação:** a escolha final de cada linguagem pode ser revista nas etapas seguintes. Nesta etapa, o compromisso é apenas com o problema, não com a implementação.
+**Revisão (Etapa 06):** o paradigma funcional foi implementado em **Python**, e
+não em Elixir, por dois motivos: os exemplos da aula 19 estão em Python, e a
+linguagem já é conhecida, enquanto Elixir ou Haskell exigiriam estudar a
+linguagem antes de estudar o paradigma — o mesmo critério usado para C e Java
+na decisão D04. Como o Python não
+impõe imutabilidade nem proíbe laços, essas propriedades foram mantidas por
+disciplina: tipos com `@dataclass(frozen=True)`, coleções em `tuple` e
+`frozenset`, e efeitos colaterais isolados em `funcional/app.py`.
