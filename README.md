@@ -34,6 +34,7 @@ Especificação formal: [`docs/especificacao.md`](docs/especificacao.md)
 - `[P4-ETAPA-04]` — Implementação orientada a objetos ([`poo/`](poo/))
 - `[P4-ETAPA-05]` — Comparação entre imperativo e POO ([`docs/comparacao-final.md`](docs/comparacao-final.md))
 - `[P4-ETAPA-06]` — Implementação funcional ([`funcional/`](funcional/))
+- `[P4-ETAPA-07]` — Implementação lógica ([`logico/`](logico/))
 
 ---
 
@@ -99,6 +100,18 @@ python3 app.py --testes     roda os 15 casos da Etapa 02
 Arquivos: `nucleo.py` (núcleo puro: tipos, regras e operações), `cenario.py`
 (situação inicial) e `app.py` (os 15 casos e a única parte impura). A reflexão
 está em [`funcional/reflexao.md`](funcional/reflexao.md).
+
+### Lógico (Prolog)
+
+Dentro da pasta `logico/`:
+
+```
+swipl agenda.pl          carrega a base de conhecimento
+?- rodar_testes.         pra rodar os cados de teste
+```
+
+Arquivos: `agenda.pl` (fatos, regras, consultas e os 15 casos) e
+`consultas.md` (as consultas com resultado esperado e explicação).
 
 ---
 
